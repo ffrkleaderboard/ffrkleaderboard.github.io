@@ -245,34 +245,35 @@ JCD2-HM,12,JCD2,Knight (HM),,,Knight D???,,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#00
 JCD2-HM,13,JCD2,Monk (HM),,JCD2-HM-13.webp,,⏴⋅MAY⋅2026,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
 JCD2-HM,14,JCD2,Dragoon (HM),,JCD2-HM-14.webp,,⏴⋅JUN⋅2026,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
 JCD2-HM,15,JCD2,Summoner (HM),,,Summoner D???,,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,1,JCD,Witch,,JCD-1.webp,,⏴⋅FEB⋅2024,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,2,JCD,Warrior II,,JCD-2.webp,,⏴⋅JUN⋅2024,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,3,JCD,Warrior I,,JCD-3.webp,,⏴⋅APR⋅2024,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,4,JCD,Mage II,,JCD-4.webp,,⏴⋅NOV⋅2024,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,5,JCD,Mage I,,JCD-5.webp,,⏴⋅AUG⋅2024,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,6,JCD,Machinist,,JCD-6.webp,,⏴⋅MAR⋅2025,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,7,JCD,Sharpshooter,,JCD-7.webp,,⏴⋅JAN⋅2025,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,8,JCD,Spellblade,,JCD-8.webp,,⏴⋅AUG⋅2024,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,9,JCD,Samurai,,JCD-9.webp,,⏴⋅JAN⋅2025,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,10,JCD,Ninja,,JCD-10.webp,,⏴⋅MAY⋅2025,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,11,JCD,Thief,,JCD-11.webp,,⏴⋅OCT⋅2024,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,12,JCD,Knight,,JCD-12.webp,,⏴⋅MAY⋅2025,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,13,JCD,Monk,,JCD-13.webp,,⏴⋅APR⋅2025,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,14,JCD,Dragoon,,JCD-14.webp,,⏴⋅FEB⋅2025,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,15,JCD,Summoner,,JCD-15.webp,,⏴⋅DEC⋅2023,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD,16,JCD,Darkness,,JCD-16.webp,,⏴⋅DEC⋅2026,0,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD-HM,1,JCD,Witch (HM),,JCD-HM-1.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD-HM,2,JCD,Warrior II (HM),,JCD-HM-2.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
-JCD-HM,3,JCD,Warrior I (HM),,JCD-HM-3.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD-HM,4,JCD,Mage II (HM),,JCD-HM-4.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD-HM,5,JCD,Mage I (HM),,JCD-HM-5.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD-HM,6,JCD,Machinist (HM),,JCD-HM-6.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
-JCD-HM,7,JCD,Sharpshooter (HM),,JCD-HM-7.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
-JCD-HM,8,JCD,Spellblade (HM),,JCD-HM-8.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD-HM,9,JCD,Samurai (HM),,JCD-HM-9.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#00ff00
-JCD-HM,10,JCD,Ninja (HM),,JCD-HM-10.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
-JCD-HM,11,JCD,Thief (HM),,JCD-HM-11.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
-JCD-HM,12,JCD,Knight (HM),,JCD-HM-12.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
-JCD-HM,13,JCD,Monk (HM),,JCD-HM-13.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
-JCD-HM,14,JCD,Dragoon (HM),,JCD-HM-14.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
-JCD-HM,15,JCD,Summoner (HM),,JCD-HM-15.webp,,,0,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
+JCD,1,JCD,Witch,,JCD-1.webp,,⏴⋅FEB⋅2024,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,2,JCD,Warrior II,,JCD-2.webp,,⏴⋅JUN⋅2024,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,3,JCD,Warrior I,,JCD-3.webp,,⏴⋅APR⋅2024,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,4,JCD,Mage II,,JCD-4.webp,,⏴⋅NOV⋅2024,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,5,JCD,Mage I,,JCD-5.webp,,⏴⋅AUG⋅2024,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,6,JCD,Machinist,,JCD-6.webp,,⏴⋅MAR⋅2025,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,7,JCD,Sharpshooter,,JCD-7.webp,,⏴⋅JAN⋅2025,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,8,JCD,Spellblade,,JCD-8.webp,,⏴⋅AUG⋅2024,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,9,JCD,Samurai,,JCD-9.webp,,⏴⋅JAN⋅2025,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,10,JCD,Ninja,,JCD-10.webp,,⏴⋅MAY⋅2025,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,11,JCD,Thief,,JCD-11.webp,,⏴⋅OCT⋅2024,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,12,JCD,Knight,,JCD-12.webp,,⏴⋅MAY⋅2025,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,13,JCD,Monk,,JCD-13.webp,,⏴⋅APR⋅2025,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,14,JCD,Dragoon,,JCD-14.webp,,⏴⋅FEB⋅2025,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,15,JCD,Summoner,,JCD-15.webp,,⏴⋅DEC⋅2023,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD,16,JCD,Darkness,,JCD-16.webp,,⏴⋅DEC⋅2026,1,#34a853,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD-HM,1,JCD,Witch (HM),,JCD-HM-1.webp,,⏴⋅FEB⋅2024,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD-HM,2,JCD,Warrior II (HM),,JCD-HM-2.webp,,⏴⋅JUN⋅2024,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
+JCD-HM,3,JCD,Warrior I (HM),,JCD-HM-3.webp,,⏴⋅APR⋅2024,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD-HM,4,JCD,Mage II (HM),,JCD-HM-4.webp,,⏴⋅NOV⋅2024,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD-HM,5,JCD,Mage I (HM),,JCD-HM-5.webp,,⏴⋅AUG⋅2024,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD-HM,6,JCD,Machinist (HM),,JCD-HM-6.webp,,⏴⋅MAR⋅2025,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
+JCD-HM,7,JCD,Sharpshooter (HM),,JCD-HM-7.webp,,⏴⋅JAN⋅2025,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
+JCD-HM,8,JCD,Spellblade (HM),,JCD-HM-8.webp,,⏴⋅AUG⋅2024,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD-HM,9,JCD,Samurai (HM),,JCD-HM-9.webp,,⏴⋅JAN⋅2025,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#00ff00
+JCD-HM,10,JCD,Ninja (HM),,JCD-HM-10.webp,,⏴⋅MAY⋅2025,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
+JCD-HM,11,JCD,Thief (HM),,JCD-HM-11.webp,,⏴⋅OCT⋅2024,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
+JCD-HM,12,JCD,Knight (HM),,JCD-HM-12.webp,,⏴⋅MAY⋅2025,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
+JCD-HM,13,JCD,Monk (HM),,JCD-HM-13.webp,,⏴⋅APR⋅2025,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
+JCD-HM,14,JCD,Dragoon (HM),,JCD-HM-14.webp,,⏴⋅FEB⋅2025,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
+JCD-HM,15,JCD,Summoner (HM),,JCD-HM-15.webp,,⏴⋅DEC⋅2023,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
+JCD-HM,16,JCD,Darkness (HM),,JCD-HM-16.webp,,⏴⋅DEC⋅2026,1,#007f00,#ffffff,#e6ffe6,#d6ffd6,#b7b7b7
