@@ -1,7 +1,7 @@
 sheet,position,cd,boss,variant,banner,label,date_label,has_date,head,head_text,row_odd,row_even,label_color
 LICH,1,CD,Paradox Lich,Physical Water Weak,,,,0,#00007f,#ffffff,#e6f0ff,#cce0ff,#00ffff
 LICH,2,CD,Paradox Lich,Magical Water Weak,,,,0,#00007f,#ffffff,#e6f0ff,#cce0ff,#00ffff
-LICH,3,CD,Paradox Lich,Physical Fire Weak,,,,0,#7f0000,#ffffff,#ffe6e6,#ffd6d6,#000000
+LICH,3,CD,Paradox Lich,Physical Fire Weak,LICH-3.webp,,,0,#7f0000,#ffffff,#ffe6e6,#ffd6d6,#b7b7b7
 LICH,4,CD,Paradox Lich,Magical Fire Weak,,,,0,#7f0000,#ffffff,#ffe6e6,#ffd6d6,#666666
 LICH,5,CD,Paradox Lich,Physical Ice Weak,,,,0,#33669a,#ffffff,#e6f3ff,#d6ebff,#00ffff
 LICH,6,CD,Paradox Lich,Magical Ice Weak,,,,0,#33669a,#ffffff,#e6f3ff,#d6ebff,#00ffff
@@ -19,7 +19,7 @@ LICH,17,CD,Paradox Lich,Physical Poison Weak,,,,0,#00331a,#ffffff,#e6f5ec,#cceee
 LICH,18,CD,Paradox Lich,Magical Poison Weak,,,,0,#00331a,#ffffff,#e6f5ec,#cceee0,#00ffff
 LICH-HM,1,CD,Paradox Lich (HM),Physical Water Weak,,,,0,#00007f,#ffffff,#e6f0ff,#cce0ff,#00ffff
 LICH-HM,2,CD,Paradox Lich (HM),Magical Water Weak,,,,0,#00007f,#ffffff,#e6f0ff,#cce0ff,#b7b7b7
-LICH-HM,3,CD,Paradox Lich (HM),Physical Fire Weak,,,,0,#7f0000,#ffffff,#ffe6e6,#ffd6d6,#00ffff
+LICH-HM,3,CD,Paradox Lich (HM),Physical Fire Weak,LICH-HM-3.webp,,,0,#7f0000,#ffffff,#ffe6e6,#ffd6d6,#00ffff
 LICH-HM,4,CD,Paradox Lich (HM),Magical Fire Weak,,,,0,#7f0000,#ffffff,#ffe6e6,#ffd6d6,#b7b7b7
 LICH-HM,5,CD,Paradox Lich (HM),Physical Ice Weak,,,,0,#33669a,#ffffff,#e6f3ff,#d6ebff,#00ffff
 LICH-HM,6,CD,Paradox Lich (HM),Magical Ice Weak,,,,0,#33669a,#ffffff,#e6f3ff,#d6ebff,#b7b7b7
